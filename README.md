@@ -44,13 +44,6 @@
 - 插件授权 / 反逆向保护机制  
 - JVM 底层机制研究  
 
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VanitySynth&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VanitySynth&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
